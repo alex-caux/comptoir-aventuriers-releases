@@ -1,0 +1,185 @@
+{
+  "version": "0.47.0",
+  "build": 65,
+  "apk": "https://raw.githubusercontent.com/alex-caux/comptoir-aventuriers-releases/main/comptoir-aventuriers.apk",
+  "taille": 46279630,
+  "sha256": "3ace4f6120061e4186277b382e420b5687ac954237a695c58365f72f6b2a4373",
+  "notes": [
+    {
+      "version": "0.47.0",
+      "build": 65,
+      "lignes": [
+        {
+          "icon": "broche",
+          "t": "Les gardiens n’exigent plus une tenue, mais un accessoire du pays. Il renforce ce que tu portes déjà : tu gardes ton arme préférée, et ses améliorations te suivent partout."
+        },
+        {
+          "icon": "garde",
+          "t": "La tenue du pays devient un choix : forge ses quatre pièces, porte-les ensemble, et tu es plus fort dans ce pays."
+        },
+        {
+          "icon": "marteau",
+          "t": "Comme tes améliorations ne se perdent plus, elles coûtent plus cher à partir de la quatrième."
+        }
+      ]
+    },
+    {
+      "version": "0.46.0",
+      "build": 64,
+      "lignes": [
+        {
+          "icon": "groupe",
+          "t": "La tablée se bat enfin pour de vrai : une scène en plein écran, trois actes, et chacun ses gestes."
+        },
+        {
+          "icon": "coup",
+          "t": "Trois moments où tu comptes : frapper quand ça brille, se protéger au grand coup, couvrir l’ami que le gardien vise."
+        },
+        {
+          "icon": "garde",
+          "t": "La roue de risque dit vrai : pour le Voleur, le Rôdeur et le Magicien, chaque cran est de nouveau plus risqué que le précédent."
+        },
+        {
+          "icon": "eclat",
+          "t": "Le loup clair a une nouvelle robe, gris argenté."
+        },
+        {
+          "icon": "feuille",
+          "t": "Sur la route de Froidbourg, l’herbe du Bosquet a retrouvé ses brins, et les voleurs disent enfin ce qu’ils sont : des gobelins, menés par un hobgobelin."
+        }
+      ]
+    },
+    {
+      "version": "0.45.1",
+      "build": 63,
+      "lignes": [
+        {
+          "icon": "bulle",
+          "t": "En Auto, plus aucune fenêtre ne s’ouvre et ne part toute seule : une ligne dit ce que tu as rencontré, et ce qui se lit attend que tu l’aies lu."
+        },
+        {
+          "icon": "zones",
+          "t": "En Auto, les croisements s’empilent : tu choisis le sentier calme ou les griffes quand tu veux."
+        },
+        {
+          "icon": "coup",
+          "t": "Tes dégâts par seconde restent affichés dans tous les combats."
+        },
+        {
+          "icon": "dague",
+          "t": "Le Voleur disparaît vraiment, dès l’appui, même en plein combat : il se glisse dans le dos de l’ennemi, ou à côté s’il n’y a pas la place."
+        },
+        {
+          "icon": "fiole",
+          "t": "Le jeu est de nouveau fluide en Auto. Pour économiser la batterie, choisis les effets légers dans les réglages."
+        },
+        {
+          "icon": "or",
+          "t": "En Auto, le marchand de la route et l’inconnu attendent ta réponse : ils ne prennent plus rien sans toi."
+        },
+        {
+          "icon": "zones",
+          "t": "L’Auto reprend à ta dernière série, même si tu viens de traverser un ancien lieu à pied."
+        },
+        {
+          "icon": "tresor",
+          "t": "Au retour d’une absence, Elie te tend un coffre : ouvre-le, et ton butin en sort pièce par pièce."
+        },
+        {
+          "icon": "retour",
+          "t": "Dans une partie d’essai, le bouton « Ma partie » reste à l’écran. Le mode graphique « Cinéma » a été retiré."
+        }
+      ]
+    },
+    {
+      "version": "0.45.0",
+      "build": 62,
+      "lignes": [
+        {
+          "icon": "bulle",
+          "t": "Les tutos se jouent dans une partie à part : touche le rond bleu, sur la carte. Tu ne peux rien y perdre, et tu peux les refaire."
+        },
+        {
+          "icon": "tresor",
+          "t": "Ouvre tous tes coffres d’un coup : un dé par coffre, et le plus beau en grand."
+        },
+        {
+          "icon": "flamme",
+          "t": "Le feu de toutes les cheminées bouge, à la forge comme chez toi."
+        }
+      ]
+    },
+    {
+      "version": "0.44.1",
+      "build": 61,
+      "lignes": [
+        {
+          "icon": "coup",
+          "t": "Les combats se lisent mieux : les ennemis se placent à côté de toi, et chaque barre de vie est bien à sa place."
+        },
+        {
+          "icon": "zones",
+          "t": "Le brouillard est vraiment doux, sans carreaux."
+        }
+      ]
+    },
+    {
+      "version": "0.44.0",
+      "build": 60,
+      "lignes": [
+        {
+          "icon": "zones",
+          "t": "Ta mission est toujours visible en haut : quoi faire, et pour quoi. Touche-la pour savoir où, comment et pourquoi."
+        }
+      ]
+    },
+    {
+      "version": "0.43.1",
+      "build": 59,
+      "lignes": [
+        {
+          "icon": "livre",
+          "t": "Dans les Archives, tu peux te battre dès que tu descends à pied, sans passer par « Partir »."
+        },
+        {
+          "icon": "etoile",
+          "t": "Quand deux bonnes nouvelles arrivent en même temps, un seul air de victoire se joue."
+        }
+      ]
+    },
+    {
+      "version": "0.43.0",
+      "build": 58,
+      "lignes": [
+        {
+          "icon": "souffle",
+          "t": "La cuisine change : choisis tes ingrédients et leurs doses. 20 nouvelles recettes à trouver, et un plat parfait est plus fort."
+        },
+        {
+          "icon": "village",
+          "t": "Ton jardin et ton enclos donnent de nouveaux ingrédients. Les recettes de ton ancien carnet disparaissent."
+        },
+        {
+          "icon": "sablier",
+          "t": "Le jeu use moins de batterie, surtout quand tu laisses l’Auto jouer."
+        },
+        {
+          "icon": "zones",
+          "t": "Le brouillard est plus doux, et un lieu secret se trouve enfin à sa vraie place."
+        },
+        {
+          "icon": "groupe",
+          "t": "Odo, Maïwenn et Sidonie viennent jusqu’à toi pour te parler. Une potion ne fait plus de bruit en boucle."
+        },
+        {
+          "icon": "marteau",
+          "t": "Avant de construire, tu vois ce que tu as à côté de ce que ça coûte."
+        },
+        {
+          "icon": "bien-cartes",
+          "t": "La fiche d’un paquet de cartes est plus claire, et la croix ne ferme plus toute la boutique."
+        }
+      ]
+    }
+  ]
+}
